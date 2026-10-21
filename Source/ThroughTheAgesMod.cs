@@ -3,7 +3,6 @@ using Verse;
 
 namespace VFEC_ThroughTheAges
 {
-    // Skeleton: tech sync, tier profiles, loadout patch and Arsenal panel are added in later steps (see DESIGN.md).
     [StaticConstructorOnStartup]
     public static class ThroughTheAgesMod
     {
@@ -13,7 +12,8 @@ namespace VFEC_ThroughTheAges
 
         static ThroughTheAgesMod()
         {
-            Log.Message("[VFEC ThroughTheAges] Loaded (skeleton).");
+            TechTiers.BaselineSnapshot.Capture();
+            Log.Message("[VFEC ThroughTheAges] Loaded.");
         }
     }
 }

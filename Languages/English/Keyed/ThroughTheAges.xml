@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TTA.Settings.Category>VFE Classical - Through The Ages</TTA.Settings.Category>
+  <TTA.Settings.ProgressWithoutAlliance>Republics progress even if not rallied</TTA.Settings.ProgressWithoutAlliance>
+  <TTA.Settings.ProgressWithoutAlliance.Desc>By default only Republics you have rallied follow your era. Enable this for a game where they are your opponents: they then use the mod's default equipment for each era.</TTA.Settings.ProgressWithoutAlliance.Desc>
+  <TTA.Settings.ModifyFactionTechLevel>Set the Republics' tech level</TTA.Settings.ModifyFactionTechLevel>
+  <TTA.Settings.ModifyFactionTechLevel.Desc>Write the era into the tech level of the Republic factions, which the game uses when generating their pawns. Disable it to leave the factions' tech level untouched.</TTA.Settings.ModifyFactionTechLevel.Desc>
+  <TTA.Settings.AllowRegression>Allow a Republic to go back to a lower era</TTA.Settings.AllowRegression>
+  <TTA.Settings.AllowRegression.Desc>If your own era goes down, Republics normally keep the one they reached.</TTA.Settings.AllowRegression.Desc>
+  <TTA.Settings.DebugLog>Debug log</TTA.Settings.DebugLog>
+  <TTA.Letter.Label>{0} enters a new era</TTA.Letter.Label>
+  <TTA.Letter.Text>Following your progress, {0} has reached the {1} era.</TTA.Letter.Text>
+</LanguageData>
