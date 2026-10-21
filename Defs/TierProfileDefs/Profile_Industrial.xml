@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Default equipment of the Industrial era. Spacer and Ultra use it until they get their own profile. -->
+  <VFEC_ThroughTheAges.TierProfileDef>
+    <defName>TTA_Profile_Industrial</defName>
+    <label>Industrial</label>
+    <techLevel>Industrial</techLevel>
+    <clothing>
+      <li>Apparel_BasicShirt</li>
+      <li>Apparel_Pants</li>
+    </clothing>
+    <kinds>
+      <li>
+        <kind>VFEC_TownGuard</kind>
+        <weapon>Gun_Revolver</weapon>
+        <armor>Apparel_FlakVest</armor>
+        <helmet>Apparel_SimpleHelmet</helmet>
+        <clearShield>true</clearShield>
+      </li>
+      <li>
+        <kind>VFEC_Legionnaire</kind>
+        <weapon>Gun_BoltActionRifle</weapon>
+        <armor>Apparel_FlakVest</armor>
+        <helmet>Apparel_SimpleHelmet</helmet>
+        <clearShield>true</clearShield>
+      </li>
+      <li>
+        <kind>VFEC_RepublicArcher</kind>
+        <weapon>Gun_BoltActionRifle</weapon>
+        <armor>Apparel_FlakVest</armor>
+        <helmet>Apparel_SimpleHelmet</helmet>
+        <clearShield>true</clearShield>
+      </li>
+      <li>
+        <kind>VFEC_RepublicAuxilia</kind>
+        <weapon>Gun_PumpShotgun</weapon>
+        <armor>Apparel_FlakVest</armor>
+        <helmet>Apparel_SimpleHelmet</helmet>
+        <clearShield>true</clearShield>
+      </li>
+      <li>
+        <kind>VFEC_ScorpionOperator</kind>
+        <weapon>Gun_LMG</weapon>
+        <armor>Apparel_FlakVest</armor>
+        <helmet>Apparel_SimpleHelmet</helmet>
+        <clearShield>true</clearShield>
+      </li>
+      <li>
+        <kind>VFEC_Centurion</kind>
+        <weapon>Gun_AssaultRifle</weapon>
+        <armor>Apparel_FlakJacket</armor>
+        <helmet>Apparel_AdvancedHelmet</helmet>
+        <clearShield>true</clearShield>
+      </li>
+      <li>
+        <kind>VFEC_Praetorian</kind>
+        <weapon>Gun_HeavySMG</weapon>
+        <armor>Apparel_FlakJacket</armor>
+        <helmet>Apparel_AdvancedHelmet</helmet>
+        <clearShield>true</clearShield>
+      </li>
+    </kinds>
+  </VFEC_ThroughTheAges.TierProfileDef>
+
+</Defs>

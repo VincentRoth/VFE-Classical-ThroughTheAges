@@ -13,6 +13,7 @@ namespace VFEC_ThroughTheAges
         static ThroughTheAgesMod()
         {
             TechTiers.BaselineSnapshot.Capture();
+            LoadoutApplier.Patch(Harm);
             Log.Message("[VFEC ThroughTheAges] Loaded.");
         }
     }

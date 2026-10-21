@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Default equipment of the Medieval era. Not limited by technology: used for Republics
+       that are not rallied, and by the "Medieval" default button of the Arsenal. -->
+  <VFEC_ThroughTheAges.TierProfileDef>
+    <defName>TTA_Profile_Medieval</defName>
+    <label>Medieval</label>
+    <techLevel>Medieval</techLevel>
+    <clothing>
+      <li>Apparel_BasicShirt</li>
+      <li>Apparel_Pants</li>
+    </clothing>
+    <kinds>
+      <li>
+        <kind>VFEC_TownGuard</kind>
+        <weapon>MeleeWeapon_Gladius</weapon>
+        <armor>VFEC_Apparel_LegionnaireArmor</armor>
+        <helmet>VFEC_Apparel_LegionnaireHelmet</helmet>
+      </li>
+      <li>
+        <kind>VFEC_Legionnaire</kind>
+        <weapon>MeleeWeapon_LongSword</weapon>
+        <armor>VFEC_Apparel_LegionnaireArmor</armor>
+        <helmet>VFEC_Apparel_LegionnaireHelmet</helmet>
+      </li>
+      <li>
+        <kind>VFEC_RepublicArcher</kind>
+        <weapon>Bow_Recurve</weapon>
+        <armor>VFEC_Apparel_LegionnaireArmor</armor>
+      </li>
+      <li>
+        <kind>VFEC_RepublicAuxilia</kind>
+        <weapon>Bow_Great</weapon>
+        <armor>VFEC_Apparel_LegionnaireArmor</armor>
+      </li>
+      <li>
+        <kind>VFEC_ScorpionOperator</kind>
+        <weapon>VFEC_Weapon_Scorpion</weapon>
+        <armor>VFEC_Apparel_LegionnaireArmor</armor>
+        <helmet>VFEC_Apparel_LegionnaireHelmet</helmet>
+      </li>
+      <li>
+        <kind>VFEC_Centurion</kind>
+        <weapon>MeleeWeapon_LongSword</weapon>
+        <armor>VFEC_Apparel_CenturionArmor</armor>
+        <helmet>VFEC_Apparel_CenturionHelmet</helmet>
+      </li>
+      <li>
+        <kind>VFEC_Praetorian</kind>
+        <weapon>MeleeWeapon_Mace</weapon>
+        <armor>Apparel_PlateArmor</armor>
+        <helmet>VFEC_Apparel_CenturionHelmet</helmet>
+      </li>
+    </kinds>
+  </VFEC_ThroughTheAges.TierProfileDef>
+
+</Defs>

@@ -27,6 +27,31 @@ namespace VFEC_ThroughTheAges
         [DebugAction("Through The Ages", "Resync Republics now", allowedGameStates = AllowedGameStates.Playing)]
         private static void ResyncNow() => GameComponent_TechSync.Instance?.Sync(true);
 
+        [DebugAction("Through The Ages", "Spawn Republic soldier...", allowedGameStates = AllowedGameStates.PlayingOnMap)]
+        private static void SpawnSoldier()
+        {
+            var factionOptions = new List<DebugMenuOption>();
+            foreach (var faction in TechTiers.Republics())
+            {
+                var capturedFaction = faction;
+                factionOptions.Add(new DebugMenuOption(faction.Name, DebugMenuOptionMode.Action, () =>
+                {
+                    var kindOptions = new List<DebugMenuOption>();
+                    foreach (var kind in TierProfileDef.For(TechLevel.Ultra)?.kinds.ConvertAll(g => g.kind) ?? new List<PawnKindDef>())
+                    {
+                        var capturedKind = kind;
+                        kindOptions.Add(new DebugMenuOption(kind.label, DebugMenuOptionMode.Tool, () =>
+                        {
+                            var pawn = PawnGenerator.GeneratePawn(new PawnGenerationRequest(capturedKind, capturedFaction));
+                            GenSpawn.Spawn(pawn, UI.MouseCell(), Find.CurrentMap);
+                        }));
+                    }
+                    Find.WindowStack.Add(new Dialog_DebugOptionListLister(kindOptions));
+                }));
+            }
+            Find.WindowStack.Add(new Dialog_DebugOptionListLister(factionOptions));
+        }
+
         [DebugAction("Through The Ages", "Log Republic eras", allowedGameStates = AllowedGameStates.Playing)]
         private static void LogEras()
         {
