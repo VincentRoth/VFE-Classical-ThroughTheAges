@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>dibolic.VFEClassical.ThroughTheAges</packageId>
+  <name>VFE Classical - Through The Ages</name>
+  <author>Dibolic</author>
+  <description>Makes the Republic factions of Vanilla Factions Expanded - Classical progress through the technological eras along with the player (as advanced by another mod such as VFE Tribals 3, Tech Advancing or World Tech Level). Allied Republics use the military equipment you choose at the Republic Lectern; others use era-appropriate defaults.
+
+Work in progress: skeleton only.</description>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>OskarPotocki.VFE.Classical</packageId>
+      <displayName>Vanilla Factions Expanded - Classical</displayName>
+      <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2787850474</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>dibolic.VFEClassical.RepublicLectern</packageId>
+      <displayName>VFE Classical - Republic Lectern</displayName>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>OskarPotocki.VFE.Classical</li>
+    <li>dibolic.VFEClassical.RepublicLectern</li>
+    <li>m00nl1ght.WorldTechLevel</li>
+    <li>GHXX.TechAdvancing</li>
+  </loadAfter>
+</ModMetaData>
