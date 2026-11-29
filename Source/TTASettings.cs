@@ -13,6 +13,9 @@ namespace VFEC_ThroughTheAges
         // Let a Republic go back to a lower era when the player's era goes down.
         public bool allowRegression;
 
+        // On a new era, drop the settlements' current stock so the next visit already shows the new goods.
+        public bool refreshStockOnEraChange = true;
+
         public bool debugLog;
 
         public override void ExposeData()
@@ -21,6 +24,7 @@ namespace VFEC_ThroughTheAges
             Scribe_Values.Look(ref progressWithoutAlliance, "progressWithoutAlliance");
             Scribe_Values.Look(ref modifyFactionTechLevel, "modifyFactionTechLevel", true);
             Scribe_Values.Look(ref allowRegression, "allowRegression");
+            Scribe_Values.Look(ref refreshStockOnEraChange, "refreshStockOnEraChange", true);
             Scribe_Values.Look(ref debugLog, "debugLog");
         }
     }

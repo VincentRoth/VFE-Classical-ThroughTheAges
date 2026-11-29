@@ -17,7 +17,15 @@ namespace VFEC_ThroughTheAges
         public bool clearShield;
     }
 
-    // Default equipment of an era for the Republics. Not restricted by technology or research.
+    // Goods a Republic's traders sell from an era on, beyond what the vanilla tech level filters can express
+    // (chemfuel, components... have no tech level, so only an explicit generator can gate them).
+    public class TierStock
+    {
+        public List<TraderKindDef> traderKinds = new List<TraderKindDef>();
+        public List<StockGenerator> generators = new List<StockGenerator>();
+    }
+
+    // One era of the Republics: default equipment and trade goods. Not restricted by technology or research.
     public class TierProfileDef : Def
     {
         public TechLevel techLevel;
@@ -27,7 +35,12 @@ namespace VFEC_ThroughTheAges
 
         public List<TierKindGear> kinds = new List<TierKindGear>();
 
-        private static List<TierProfileDef> sorted;
+        public List<TierStock> stock = new List<TierStock>();
+
+        private static List<TierProfileDef> descending;
+
+        private static List<TierProfileDef> Descending =>
+            descending ?? (descending = DefDatabase<TierProfileDef>.AllDefsListForReading.OrderByDescending(p => p.techLevel).ToList());
 
         public TierKindGear GearFor(PawnKindDef kind)
         {
@@ -36,19 +49,31 @@ namespace VFEC_ThroughTheAges
             return null;
         }
 
-        // The profile of the highest era that is not above the given one (a missing era uses the previous one).
-        public static TierProfileDef For(TechLevel tier)
+        // Equipment of the highest era (not above the given one) that defines this soldier type.
+        public static TierProfileDef ForGear(TechLevel tier, PawnKindDef kind, out TierKindGear gear)
         {
-            if (sorted == null)
-                sorted = DefDatabase<TierProfileDef>.AllDefsListForReading.OrderByDescending(p => p.techLevel).ToList();
-            return sorted.FirstOrDefault(p => p.techLevel <= tier);
+            foreach (var profile in Descending)
+            {
+                if (profile.techLevel > tier) continue;
+                gear = profile.GearFor(kind);
+                if (gear != null) return profile;
+            }
+            gear = null;
+            return null;
         }
+
+        // Trade goods accumulate: every era up to the given one contributes.
+        public static IEnumerable<TierProfileDef> UpTo(TechLevel tier) =>
+            Descending.Where(p => p.techLevel <= tier).Reverse();
 
         public override IEnumerable<string> ConfigErrors()
         {
             foreach (string error in base.ConfigErrors()) yield return error;
             foreach (var item in clothing)
                 if (!item.IsApparel) yield return item.defName + " is not apparel.";
+            foreach (var entry in stock)
+                if (entry.traderKinds.NullOrEmpty() || entry.generators.NullOrEmpty())
+                    yield return "a stock entry needs traderKinds and generators.";
             foreach (var gear in kinds)
             {
                 if (gear.kind == null) yield return "a kinds entry has no kind.";

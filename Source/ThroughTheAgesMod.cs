@@ -14,6 +14,7 @@ namespace VFEC_ThroughTheAges
         {
             TechTiers.BaselineSnapshot.Capture();
             LoadoutApplier.Patch(Harm);
+            TradeStock.Patch(Harm);
             Log.Message("[VFEC ThroughTheAges] Loaded.");
         }
     }

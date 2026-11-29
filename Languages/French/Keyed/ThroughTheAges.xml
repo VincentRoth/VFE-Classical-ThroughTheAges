@@ -7,6 +7,8 @@
   <TTA.Settings.ModifyFactionTechLevel.Desc>Écrit l'ère dans le niveau technologique des factions républicaines, que le jeu utilise pour générer leurs pions. Désactivez pour laisser le niveau des factions inchangé.</TTA.Settings.ModifyFactionTechLevel.Desc>
   <TTA.Settings.AllowRegression>Autoriser une république à revenir à une ère inférieure</TTA.Settings.AllowRegression>
   <TTA.Settings.AllowRegression.Desc>Si votre propre ère baisse, les républiques gardent normalement celle qu'elles ont atteinte.</TTA.Settings.AllowRegression.Desc>
+  <TTA.Settings.RefreshStock>Renouveler le stock des colonies à chaque nouvelle ère</TTA.Settings.RefreshStock>
+  <TTA.Settings.RefreshStock.Desc>Le stock d'une colonie est renouvelé tous les 30 jours. Avec cette option, les colonies d'une république abandonnent leur stock actuel quand elle atteint une nouvelle ère : la prochaine visite montre déjà ses nouveaux biens.</TTA.Settings.RefreshStock.Desc>
   <TTA.Settings.DebugLog>Journal de débogage</TTA.Settings.DebugLog>
   <TTA.Letter.Label>{0} entre dans une nouvelle ère</TTA.Letter.Label>
   <TTA.Letter.Text>Suivant votre progression, {0} a atteint l'ère {1}.</TTA.Letter.Text>

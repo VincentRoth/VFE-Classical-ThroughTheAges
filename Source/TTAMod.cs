@@ -24,6 +24,8 @@ namespace VFEC_ThroughTheAges
                 "TTA.Settings.ModifyFactionTechLevel.Desc".Translate());
             listing.CheckboxLabeled("TTA.Settings.AllowRegression".Translate(), ref Settings.allowRegression,
                 "TTA.Settings.AllowRegression.Desc".Translate());
+            listing.CheckboxLabeled("TTA.Settings.RefreshStock".Translate(), ref Settings.refreshStockOnEraChange,
+                "TTA.Settings.RefreshStock.Desc".Translate());
             listing.CheckboxLabeled("TTA.Settings.DebugLog".Translate(), ref Settings.debugLog);
             listing.End();
         }

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
 
-  <!-- Default equipment of the Industrial era. Spacer and Ultra use it until they get their own profile. -->
+  <!-- Default equipment and trade goods of the Industrial era. Spacer and Ultra use its equipment until they get their own. -->
   <VFEC_ThroughTheAges.TierProfileDef>
     <defName>TTA_Profile_Industrial</defName>
     <label>Industrial</label>
@@ -10,6 +10,38 @@
       <li>Apparel_BasicShirt</li>
       <li>Apparel_Pants</li>
     </clothing>
+    <!-- Trade goods that appear from this era on (they have no tech level, so no vanilla filter can gate them).
+         Quantities are below the Outlanders' (Core TraderKinds_*_Outlander). -->
+    <stock>
+      <li>
+        <traderKinds><li>VFEC_Base_Republic_Standard</li></traderKinds>
+        <generators>
+          <li Class="StockGenerator_SingleDef"><thingDef>Chemfuel</thingDef><countRange>150~350</countRange></li>
+          <li Class="StockGenerator_SingleDef"><thingDef>MedicineIndustrial</thingDef><countRange>10~30</countRange></li>
+          <li Class="StockGenerator_SingleDef"><thingDef>Neutroamine</thingDef><countRange>30~100</countRange></li>
+        </generators>
+      </li>
+      <li>
+        <traderKinds><li>VFEC_Caravan_Republic_BulkGoods</li></traderKinds>
+        <generators>
+          <li Class="StockGenerator_SingleDef"><thingDef>Chemfuel</thingDef><countRange>150~300</countRange></li>
+          <li Class="StockGenerator_SingleDef"><thingDef>Neutroamine</thingDef><countRange>40~100</countRange></li>
+        </generators>
+      </li>
+      <li>
+        <traderKinds><li>VFEC_Caravan_Republic_WarMerchant</li></traderKinds>
+        <generators>
+          <li Class="StockGenerator_SingleDef"><thingDef>MedicineIndustrial</thingDef><countRange>3~10</countRange></li>
+        </generators>
+      </li>
+      <li>
+        <traderKinds><li>VFEC_Visitor_Republic_Standard</li></traderKinds>
+        <generators>
+          <li Class="StockGenerator_SingleDef"><thingDef>Chemfuel</thingDef><countRange>20~60</countRange></li>
+          <li Class="StockGenerator_SingleDef"><thingDef>MedicineIndustrial</thingDef><countRange>1~4</countRange></li>
+        </generators>
+      </li>
+    </stock>
     <kinds>
       <li>
         <kind>VFEC_TownGuard</kind>

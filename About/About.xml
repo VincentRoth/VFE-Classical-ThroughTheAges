@@ -5,7 +5,7 @@
   <author>Dibolic</author>
   <description>Makes the Republic factions of Vanilla Factions Expanded - Classical progress through the technological eras along with the player (as advanced by another mod such as VFE Tribals 3, Tech Advancing or World Tech Level). Allied Republics use the military equipment you choose at the Republic Lectern; others use era-appropriate defaults.
 
-Work in progress: for now the Republics follow the player's era (Faction tech level and a letter on each new era); tier profiles and the Arsenal tab are not implemented yet.</description>
+Work in progress. Already in: the Republics follow the player's era (faction tech level, a letter on each new era), their soldiers get era-appropriate default equipment (Medieval, Industrial; Spacer and Ultra reuse Industrial), and their traders sell more advanced goods (weapons, clothing, drugs, then chemfuel, medicine, plasteel...). Not yet: the Arsenal tab of the Republic Lectern to choose the equipment yourself.</description>
   <supportedVersions>
     <li>1.6</li>
   </supportedVersions>

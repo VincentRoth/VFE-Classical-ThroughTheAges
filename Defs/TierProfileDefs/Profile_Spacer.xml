@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Spacer era: trade goods only. Equipment comes from the Industrial profile until it is defined here. -->
+  <VFEC_ThroughTheAges.TierProfileDef>
+    <defName>TTA_Profile_Spacer</defName>
+    <label>Spacer</label>
+    <techLevel>Spacer</techLevel>
+    <stock>
+      <li>
+        <traderKinds><li>VFEC_Base_Republic_Standard</li></traderKinds>
+        <generators>
+          <li Class="StockGenerator_SingleDef"><thingDef>ComponentSpacer</thingDef><countRange>1~4</countRange></li>
+          <li Class="StockGenerator_SingleDef"><thingDef>Plasteel</thingDef><countRange>60~160</countRange></li>
+          <li Class="StockGenerator_SingleDef"><thingDef>Uranium</thingDef><countRange>20~100</countRange></li>
+        </generators>
+      </li>
+      <li>
+        <traderKinds><li>VFEC_Caravan_Republic_BulkGoods</li></traderKinds>
+        <generators>
+          <li Class="StockGenerator_SingleDef"><thingDef>Plasteel</thingDef><countRange>30~100</countRange></li>
+        </generators>
+      </li>
+      <li>
+        <traderKinds><li>VFEC_Caravan_Republic_WarMerchant</li></traderKinds>
+        <generators>
+          <li Class="StockGenerator_SingleDef"><thingDef>ComponentSpacer</thingDef><countRange>0~2</countRange></li>
+        </generators>
+      </li>
+    </stock>
+  </VFEC_ThroughTheAges.TierProfileDef>
+
+</Defs>

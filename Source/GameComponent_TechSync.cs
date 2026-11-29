@@ -63,6 +63,7 @@ namespace VFEC_ThroughTheAges
 
                 applied[faction] = target;
                 TierApplier.Apply(faction, target);
+                if (notify && TTAMod.Settings.refreshStockOnEraChange) TradeStock.RefreshSettlements(faction);
                 if (notify && target > current) Notify(faction, target);
             }
         }

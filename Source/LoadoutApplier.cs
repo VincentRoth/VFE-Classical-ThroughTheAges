@@ -39,13 +39,28 @@ namespace VFEC_ThroughTheAges
             var component = GameComponent_TechSync.Instance;
             if (component == null) return;
             var tier = component.AppliedTier(faction);
-            if (tier <= TechLevel.Neolithic) return;
+            if (tier <= TechLevel.Neolithic)
+            {
+                DebugLog(pawn, faction, "faction is still " + tier + " (not rallied, or the option for non-rallied Republics is off)");
+                return;
+            }
 
-            var profile = TierProfileDef.For(tier);
-            var gear = profile?.GearFor(pawn.kindDef);
-            if (gear == null) return;
+            var profile = TierProfileDef.ForGear(tier, pawn.kindDef, out var gear);
+            if (profile == null)
+            {
+                DebugLog(pawn, faction, "no equipment for " + pawn.kindDef.defName + " in the " + tier + " profile");
+                return;
+            }
 
+            DebugLog(pawn, faction, "equipped with the " + profile.techLevel + " profile (era " + tier + ")");
             Equip(pawn, gear, profile, tier);
+        }
+
+        // With "Debug log" on, say why a Republic pawn was or was not equipped.
+        private static void DebugLog(Pawn pawn, Faction faction, string message)
+        {
+            if (TTAMod.Settings.debugLog)
+                Log.Message("[VFEC ThroughTheAges] " + pawn.LabelShortCap + " (" + faction.Name + "): " + message);
         }
 
         private static void Equip(Pawn pawn, TierKindGear gear, TierProfileDef profile, TechLevel tier)

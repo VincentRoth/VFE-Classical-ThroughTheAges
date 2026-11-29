@@ -7,6 +7,8 @@
   <TTA.Settings.ModifyFactionTechLevel.Desc>Write the era into the tech level of the Republic factions, which the game uses when generating their pawns. Disable it to leave the factions' tech level untouched.</TTA.Settings.ModifyFactionTechLevel.Desc>
   <TTA.Settings.AllowRegression>Allow a Republic to go back to a lower era</TTA.Settings.AllowRegression>
   <TTA.Settings.AllowRegression.Desc>If your own era goes down, Republics normally keep the one they reached.</TTA.Settings.AllowRegression.Desc>
+  <TTA.Settings.RefreshStock>Renew settlement stock on a new era</TTA.Settings.RefreshStock>
+  <TTA.Settings.RefreshStock.Desc>Settlement stock is renewed every 30 days. With this option, a Republic's settlements drop their current stock when it reaches a new era, so the next visit already shows its new goods.</TTA.Settings.RefreshStock.Desc>
   <TTA.Settings.DebugLog>Debug log</TTA.Settings.DebugLog>
   <TTA.Letter.Label>{0} enters a new era</TTA.Letter.Label>
   <TTA.Letter.Text>Following your progress, {0} has reached the {1} era.</TTA.Letter.Text>
