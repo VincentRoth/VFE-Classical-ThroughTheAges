@@ -3,3 +3,4 @@ Source/**/obj
 Source/**/bin
 *.pdb
 *.zip
+!Assets.zip
